@@ -1,7 +1,7 @@
 {{ config(materialized='table') }}
 
 
-with fact_program_enrollment as
+with fct_program_enrollment as
     (
     select
         *
@@ -10,4 +10,4 @@ with fact_program_enrollment as
 
 select
     *
-from fact_program_enrollment
+from fct_program_enrollment
